@@ -5,7 +5,7 @@
 
 ## Objectives
 - To work on a project that fosters personal development
-- To contribute a 'fun' (non-serious) project to Tier 2 (inc blog piece)
+- To contribute a fun (non-serious) project to Tier 2 (inc blog piece)
 - To reach out to the creators of wafflegame.net and pursue wider distribution
 
 ## Problem Statement
