@@ -1,1 +1,0 @@
-Please review the sub-pages for information about how tests are written and executed for this application.
