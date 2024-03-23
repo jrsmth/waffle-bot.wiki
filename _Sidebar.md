@@ -1,1 +1,0 @@
-Please review the pages in this sidebar for information about writing and executing tests for this project.
