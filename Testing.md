@@ -75,3 +75,7 @@ to intercept outbound requests by patching in a mock for the import of `urllib` 
 All going as expected, we would be able to prevent our application from successfully communicating with Slack's API, and 
 have greater control over how the 'API' would respond, depending on how calls to `urllib` would be handled. One idea for this is to 
 replicate a 'Stub' in a similar fashion to how you can use Wiremock in JUnit testing: https://wiremock.org/docs/junit-extensions/
+
+## Code Coverage
+- Note: it takes a while (10+ mins) for the code coverage badge to be updated in the `README.md`
+- Each python directory needs an `__init__.py` to be be treated as a sub-module and be picked up in the code coverage scan
