@@ -1,4 +1,3 @@
-# Features
 <!-- @LatestFirst -->
 
 ## Scroll Command (`0.3.x`)
